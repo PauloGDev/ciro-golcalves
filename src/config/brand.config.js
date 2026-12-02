@@ -1,0 +1,1 @@
+export const defaultBrand={logoText:"AFG & Taques",colors:{primary:"#7D7B5C",primaryStrong:"#000000",accent:"#DFE1A5",surface:"#DFE1A5",background:"#DFE1A5",text:"#000000",muted:"#7D7B5C"},fonts:{display:"Georgia, 'Times New Roman', serif",body:"DM Sans, Arial, sans-serif"},radius:"3px"};

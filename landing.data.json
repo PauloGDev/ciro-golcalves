@@ -1,0 +1,13 @@
+{
+  "project": {"name":"AFG & Taques Advogados - Descontos Consignados MT","displayName":"AFG & Taques Advogados","conversionAction":"WhatsApp","slug":"afg-taques-consignados-mt","sourceTemplate":"Template 1 - Landing Page institucional","sourceVersion":"1.2.0"},
+  "professional":{"name":"AFG & Taques Advogados","officeName":"AFG & Taques Advogados","oab":"OAB/MT 1.777","area":"Cartão consignado para servidores de Mato Grosso","city":"Cuiabá/MT","biography":"Atuação na defesa de servidores públicos estaduais de Mato Grosso em questões de consignados e cartão benefício, desde novembro de 2024."},
+  "contact":{"whatsapp":"556530527599","whatsappMessage":"Olá, gostaria de entender a situação do meu contrato de cartão consignado.","email":"afgetaquesconsigados@afgetaquesadvogados.adv.br","linkedin":""},
+  "location":{"city":"Cuiabá/MT","regions":"Atendimento presencial em Cuiabá e on-line em todo Mato Grosso","address":"Av. Bosque da Saúde, nº 322, Cuiabá/MT","hours":"Segunda a sexta, das 8h às 12h e das 14h às 18h","mapsQuery":"Av. Bosque da Saúde, 322, Cuiabá, MT"},
+  "theme":{"primary":"#7D7B5C","secondary":"#000000","style":"Institucional editorial"},
+  "hero":{"title":"Descontos de cartão consignado em Mato Grosso","description":"Informações sobre o cenário, a situação atual e os documentos para análise individual.","cta":"Entender meu caso"},
+  "audience":"Servidores públicos estaduais, municipais, federais e de outros Poderes em Mato Grosso",
+  "services":[{"title":"Análise de cartão consignado","description":"Análise individual de contratos, descontos e documentos relacionados."}],
+  "assets":"Imagens enviadas pela equipe para a landing page",
+  "approval":{"responsible":"Aguardando aprovação do escritório","approved":false},
+  "pending":["Confirmar domínio oficial antes de canonical e sitemap","Revisar identidade visual com manual de marca","Adicionar URL da política de privacidade","Aprovação final da copy e atualização processual"]
+}
